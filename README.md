@@ -1,5 +1,3 @@
-# LeonardoPortoGitHub01
-
 ## 👋 Olá, eu sou Leonardo Porto  
 
 Sou um profissional em transição do setor de **Logística** para o universo da **tecnologia e inovação**.  
